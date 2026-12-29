@@ -42,8 +42,7 @@ ob_end_flush();
                     <ul class="navbar-nav ml-auto my-2 my-lg-0">
                         <li class="nav-item"><a class="nav-link js-scroll-trigger" href="index.php?page=home">Home</a></li>
                         <li class="nav-item"><a class="nav-link js-scroll-trigger" href="index.php?page=about">About</a></li>
-                        
-                     
+                        <li class="nav-item"><a class="nav-link js-scroll-trigger" href="admin/login.php">Admin Login</a></li>
                     </ul>
                 </div>
             </div>
