@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: recruitment-management-system
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    autoDeploy: true
+    healthCheckPath: /health.php
+    envVars:
+      - key: CF_ACCOUNT_ID
+        sync: false
+      - key: CF_D1_DATABASE_ID
+        sync: false
+      - key: CF_D1_DATABASE_NAME
+        value: recruitmentmanagementsystem
+      - key: CF_API_TOKEN
+        sync: false

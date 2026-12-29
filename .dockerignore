@@ -1,0 +1,13 @@
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+.dev.vars
+*.log
+.DS_Store
+Thumbs.db
+README.md
+readme.txt
+admin/readme.txt
+database/
